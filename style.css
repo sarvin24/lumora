@@ -1,0 +1,327 @@
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@600&family=Playwrite+HU&display=swap');
+
+/* Playwrite HU reusable class */
+.playwrite-hu {
+    font-family: "Playwrite HU", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400; /* adjust as needed */
+    font-style: normal;
+}
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background-color: #EFECE3; /* Light beige/cream background */
+    background-size: cover;
+    background-attachment: fixed;
+    background-blend-mode: overlay;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background-color: rgba(239, 236, 227, 0.9);
+    padding: 40px 0 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(143, 171, 212, 0.2);
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: #8FABD4;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+.tagline {
+    /* Removed direct font-family */
+    font-size: 1rem;
+    color: #8FABD4;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+/* Hero Section */
+.hero {
+    padding: 60px 0;
+    background: linear-gradient(135deg, rgba(239, 236, 227, 0.95), rgba(239, 236, 227, 0.8)), url('assets/bg-hero.jpg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(239, 236, 227, 0.3);
+    z-index: 1;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.hero-image {
+    max-width: 280px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.hero-image:hover {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.hero-text {
+    max-width: 350px;
+    text-align: center;
+}
+
+.hero-text h2 {
+    /* Removed direct font-family */
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: #8FABD4;
+    margin-bottom: 12px;
+    letter-spacing: -0.3px;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 24px;
+    opacity: 0.9;
+}
+
+/* CTA Button */
+.cta-button {
+    display: inline-block;
+    background: linear-gradient(45deg, #8FABD4, rgba(143,171,212,0.8));
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(143,171,212,0.3);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(143,171,212,0.5);
+}
+
+/* Features Section */
+.features {
+    padding: 80px 0;
+    background: linear-gradient(135deg, rgba(239,236,227,0.95), rgba(239,236,227,0.8)), url('assets/bg-features.jpg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.features::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(239,236,227,0.4);
+    z-index: 1;
+}
+
+.features .container {
+    position: relative;
+    z-index: 2;
+}
+
+.features h2 {
+    /* Removed direct font-family */
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: #8FABD4;
+    text-align: center;
+    margin-bottom: 50px;
+    letter-spacing: -0.3px;
+}
+
+.features-list {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.feature-item {
+    background: rgba(255,255,255,0.9);
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    max-width: 280px;
+    text-align: center;
+    flex: 1;
+    min-width: 240px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.feature-item h3 {
+    /* Removed direct font-family */
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #8FABD4;
+    margin-bottom: 12px;
+}
+
+/* Tip Section */
+.tip {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #8FABD4, rgba(143,171,212,0.9)), url('assets/bg-tip.jpg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.tip::before {
+    content: '';
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(143,171,212,0.6);
+    z-index:1;
+}
+
+.tip .container {
+    position: relative;
+    z-index:2;
+}
+
+.tip h2 {
+    /* Removed direct font-family */
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    letter-spacing: -0.3px;
+}
+
+.tip p {
+    max-width: 550px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+/* Footer */
+.footer {
+    padding: 40px 0 20px;
+    background: rgba(239,236,227,0.9);
+    text-align: center;
+    border-top: 1px solid rgba(143,171,212,0.2);
+}
+
+.footer a {
+    color: #8FABD4;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: rgba(143,171,212,0.7);
+}
+
+.disclaimer {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 12px;
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .hero-image {
+        max-width: 220px;
+    }
+
+    .features-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-item {
+        max-width: 100%;
+    }
+
+    .logo {
+        font-size: 2.4rem;
+    }
+
+    .tagline {
+        font-size: 0.95rem;
+    }
+
+    .hero, .features, .tip {
+        padding: 50px 0;
+    }
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.stagger {
+    animation: staggerFade 0.6s ease forwards;
+}
+
+@keyframes staggerFade {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
